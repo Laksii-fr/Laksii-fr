@@ -52,7 +52,7 @@
 <br/>
 
   <img align="center" width="49%" src="./github-habits.svg" />
-  <img align="center" width="49%" src="./achievements.svg" />
+  <img align="center" width="49%" src="./lines-of-code.svg" />
 <br />
 <br />
 
